@@ -2,9 +2,6 @@
 //  WeatherResponse.swift
 //  WeatherCH10
 //
-//  Created by Rafael Cabrera on 8/25/26.
-//
-
 
 import Foundation
 
@@ -14,17 +11,16 @@ struct WeatherResponse: Codable {
 
 struct CurrentWeather: Codable {
     let temperature2m: Double
-    let relativeHumidity2m: Int
     let windSpeed10m: Double
     let weatherCode: Int
 
     enum CodingKeys: String, CodingKey {
         case temperature2m = "temperature_2m"
-        case relativeHumidity2m = "relative_humidity_2m"
         case windSpeed10m = "wind_speed_10m"
         case weatherCode = "weather_code"
     }
 
+    /// Human-readable label + emoji for the numeric WMO weather code.
     var condition: (description: String, symbol: String) {
         switch weatherCode {
         case 0: return ("Clear sky", "☀️")

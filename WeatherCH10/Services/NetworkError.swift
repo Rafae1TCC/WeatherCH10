@@ -5,7 +5,6 @@
 //  Created by Rafael Cabrera on 8/25/26.
 //
 
-
 import Foundation
 
 enum NetworkError: LocalizedError {
