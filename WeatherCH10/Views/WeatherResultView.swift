@@ -1,7 +1,13 @@
+//
+//  WeatherResultView.swift
+//  WeatherCH10
+//
+//  Created by Rafael Cabrera on 8/25/26.
+//
+
+
 import SwiftUI
 
-/// Pure display component: takes already-fetched data and lays it out.
-/// No networking, no state — easy to reuse and to preview.
 struct WeatherResultView: View {
     let location: Location
     let weather: CurrentWeather

@@ -1,7 +1,13 @@
+//
+//  WeatherService.swift
+//  WeatherCH10
+//
+//  Created by Rafael Cabrera on 8/25/26.
+//
+
+
 import Foundation
 
-/// Talks to the Open-Meteo Forecast API to fetch current weather
-/// conditions for a given coordinate.
 struct WeatherService {
 
     private let baseURL = "https://api.open-meteo.com/v1/forecast"

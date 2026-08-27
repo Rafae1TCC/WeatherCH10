@@ -1,7 +1,13 @@
+//
+//  GeocodingService.swift
+//  WeatherCH10
+//
+//  Created by Rafael Cabrera on 8/25/26.
+//
+
+
 import Foundation
 
-/// Talks to the Open-Meteo Geocoding API to turn a place name into
-/// a list of candidate locations (with lat/lon).
 struct GeocodingService {
 
     private let baseURL = "https://geocoding-api.open-meteo.com/v1/search"

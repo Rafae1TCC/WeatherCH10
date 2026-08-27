@@ -7,10 +7,8 @@
 
 
 import Foundation
+import Combine
 
-/// The single source of truth for the screen. The View only ever reads
-/// `state` and calls `search(for:)` — it knows nothing about URLSession,
-/// Codable, or which API is called first.
 @MainActor
 final class WeatherViewModel: ObservableObject {
 

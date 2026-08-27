@@ -8,7 +8,6 @@
 
 import Foundation
 
-/// All the ways a request to Open-Meteo can fail, in terms the UI can show.
 enum NetworkError: LocalizedError {
     case invalidURL
     case requestFailed(Error)

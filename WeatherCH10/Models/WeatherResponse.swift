@@ -1,15 +1,17 @@
+//
+//  WeatherResponse.swift
+//  WeatherCH10
+//
+//  Created by Rafael Cabrera on 8/25/26.
+//
+
+
 import Foundation
 
-/// Top-level response from the Open-Meteo Forecast API when requesting
-/// the "current" block. `current` is a nested object in the real API,
-/// so it needs its own Codable type below.
 struct WeatherResponse: Codable {
     let current: CurrentWeather
 }
 
-/// The "current" conditions we asked the API for via the `current=` query
-/// parameter. Field names match the API's variable names exactly, which
-/// keeps Codable's default synthesis working with no CodingKeys needed.
 struct CurrentWeather: Codable {
     let temperature2m: Double
     let relativeHumidity2m: Int
@@ -23,8 +25,6 @@ struct CurrentWeather: Codable {
         case weatherCode = "weather_code"
     }
 
-    /// Human-readable condition + emoji, derived from the WMO weather code.
-    /// Reference: https://open-meteo.com/en/docs (WMO Weather interpretation codes)
     var condition: (description: String, symbol: String) {
         switch weatherCode {
         case 0: return ("Clear sky", "☀️")
