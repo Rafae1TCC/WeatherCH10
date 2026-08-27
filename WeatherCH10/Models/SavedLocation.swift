@@ -14,7 +14,6 @@ final class SavedLocation: Identifiable {
     var name: String
     var latitude: Double
     var longitude: Double
-    /// User-set reference temperature (°C) that current readings are compared against.
     var baselineTemp: Double
     var note: String?
     var createdAt: Date

@@ -20,7 +20,6 @@ struct CurrentWeather: Codable {
         case weatherCode = "weather_code"
     }
 
-    /// Human-readable label + emoji for the numeric WMO weather code.
     var condition: (description: String, symbol: String) {
         switch weatherCode {
         case 0: return ("Clear sky", "☀️")

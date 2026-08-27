@@ -13,7 +13,7 @@ struct GeocodingService {
     private let baseURL = "https://geocoding-api.open-meteo.com/v1/search"
 
     func search(for query: String) async throws -> [Location] {
-        // Step 1: build the URL safely (percent-encoding handled by URLComponents).
+        // Step 1: build the URL safely
         var components = URLComponents(string: baseURL)
         components?.queryItems = [
             URLQueryItem(name: "name", value: query),
@@ -26,8 +26,7 @@ struct GeocodingService {
             throw NetworkError.invalidURL
         }
 
-        // Step 2: fetch. URLSession's async API cancels cooperatively with the
-        // enclosing Task, so no extra cancellation plumbing is needed here.
+        // Step 2: fetch.
         let data: Data
         let response: URLResponse
         do {

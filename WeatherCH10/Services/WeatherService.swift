@@ -13,7 +13,7 @@ struct WeatherService {
     private let baseURL = "https://api.open-meteo.com/v1/forecast"
 
     func fetchCurrentWeather(latitude: Double, longitude: Double) async throws -> CurrentWeather {
-        // Step 1: safe URL construction — never string-interpolate a raw URL.
+        // Step 1: safe URL construction.
         var components = URLComponents(string: baseURL)
         components?.queryItems = [
             URLQueryItem(name: "latitude", value: "\(latitude)"),
@@ -27,9 +27,7 @@ struct WeatherService {
             throw NetworkError.invalidURL
         }
 
-        // Step 2: perform the request. Task cancellation (e.g. user switched
-        // locations or pulled to refresh) propagates automatically and throws
-        // CancellationError, which callers can distinguish from a real failure.
+        // Step 2: perform the request.
         let data: Data
         let response: URLResponse
         do {

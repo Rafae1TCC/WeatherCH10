@@ -49,7 +49,6 @@ final class AddLocationViewModel: ObservableObject {
             return
         }
 
-        // Cancel any previous search before starting a new one.
         searchTask?.cancel()
         searchState = .searching
 
@@ -60,7 +59,7 @@ final class AddLocationViewModel: ObservableObject {
                 guard !Task.isCancelled else { return }
                 self.searchState = .results(results)
             } catch is CancellationError {
-                // superseded by a newer search — ignore
+                
             } catch {
                 guard !Task.isCancelled else { return }
                 self.searchState = .failed(error.localizedDescription)

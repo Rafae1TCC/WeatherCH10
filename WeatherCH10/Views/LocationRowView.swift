@@ -6,14 +6,6 @@
 //
 
 
-//
-//  LocationRowView.swift
-//  WeatherCH10
-//
-//  Pure UI. Renders whatever state/comparison it's handed — no
-//  networking, no persistence calls.
-//
-
 import SwiftUI
 
 struct LocationRowView: View {

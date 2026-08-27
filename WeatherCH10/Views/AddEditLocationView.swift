@@ -114,7 +114,6 @@ struct AddEditLocationView: View {
     }
 
     private var canSave: Bool {
-        // Baseline text must parse to a number; adding also requires a picked result.
         guard Double(baselineText) != nil else { return false }
         return isEditing || selectedLocation != nil
     }
@@ -127,7 +126,6 @@ struct AddEditLocationView: View {
     }
 
     private func save() {
-        // Safe unwrap — the Save button is disabled unless this parses.
         guard let baseline = Double(baselineText) else { return }
 
         switch mode {

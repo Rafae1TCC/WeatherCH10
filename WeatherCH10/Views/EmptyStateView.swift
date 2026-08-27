@@ -5,12 +5,6 @@
 //  Created by Rafael Cabrera on 8/26/26.
 //
 
-
-//
-//  EmptyStateView.swift
-//  WeatherCH10
-//
-
 import SwiftUI
 
 struct EmptyStateView: View {

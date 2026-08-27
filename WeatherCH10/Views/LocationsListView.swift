@@ -6,16 +6,6 @@
 //
 
 
-//
-//  LocationsListView.swift
-//  WeatherCH10
-//
-//  Root screen. Reads saved locations via @Query (SwiftData's declarative
-//  fetch — the SwiftUI-native way to observe persisted data), and delegates
-//  all networking + comparison math to LocationsViewModel. This view never
-//  calls URLSession or builds a request itself.
-//
-
 import SwiftUI
 import SwiftData
 
